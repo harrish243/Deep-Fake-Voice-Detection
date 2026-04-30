@@ -1,0 +1,16 @@
+# Large model files
+deepfake_model.h5
+
+# Datasets
+audio_fake/
+audio_real/
+fake/
+real/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
